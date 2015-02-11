@@ -13,5 +13,5 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 #####Created:  
 User types (Admin, Reviewer, User) - David Siver  
 Game Page & Login Page created - David Siver  
-Login authentication using [Devise](https://github.com/plataformatec/devise) gem - David Siver
-Controller (javascript) for game wheel
+Login authentication using [Devise](https://github.com/plataformatec/devise) gem - David Siver  
+Controller (javascript) for game wheel - Bill Cahill
