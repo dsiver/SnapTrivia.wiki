@@ -7,4 +7,4 @@ Bill Cahill
 Kristi Chastain
 David Siver
 
-###[Project Proposal](http://www.luminpdf.com/files/13338249/CahillChastainSiverProjectProposalRevised.pdf)
+###[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)
