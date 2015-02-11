@@ -1,8 +1,8 @@
-Welcome to the SnapTrivia wiki!
+#Welcome to the SnapTrivia wiki!
 
 SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 2015.
 
-Authors:
+###Authors:
 Bill Cahill
 Kristi Chastain
 David Siver
