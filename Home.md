@@ -6,3 +6,5 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 Bill Cahill
 Kristi Chastain
 David Siver
+
+###Project Proposal
