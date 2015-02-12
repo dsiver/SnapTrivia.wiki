@@ -14,5 +14,6 @@ User types (Admin, Reviewer, User) - David Siver
 Game Page & Login Page created - David Siver  
 Login authentication using [Devise](https://github.com/plataformatec/devise) gem - David Siver  
 Controller (javascript) for game wheel - Bill Cahill  
+Game wheel added to game page - Bill Cahill  
 Created Welcome and Rules pages - Kristi Chastain  
 Changed root to Welcome page - Kristi Chastain  
