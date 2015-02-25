@@ -26,3 +26,7 @@ Changed root to Welcome page - Kristi Chastain
 #### Resources
 Website used with great instructions for making installation of Postgres hassle free:
   https://www.codefellows.org/blog/three-battle-tested-ways-to-install-postgresql
+
+Codeship: https://codeship.com/
+Heroku: http://www.heroku.com/
+Heroku Toolbelt: https://toolbelt.heroku.com/
