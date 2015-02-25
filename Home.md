@@ -17,3 +17,12 @@ Controller (javascript) for game wheel - Bill Cahill
 Game wheel added to game page - Bill Cahill  
 Created Welcome and Rules pages - Kristi Chastain  
 Changed root to Welcome page - Kristi Chastain  
+
+
+#### Milestone 2 - Progress
+
+
+
+#### Resources
+Website used with great instructions for making installation of Postgres hassle free:
+  https://www.codefellows.org/blog/three-battle-tested-ways-to-install-postgresql
