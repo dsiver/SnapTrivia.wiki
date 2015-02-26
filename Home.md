@@ -33,8 +33,9 @@ Items still pending - adjustments to timeline
 Achievements  
 Start question database  
 Implement leveling criteria  
-Implement power-up
+Implement power-up  
 Quit/resign a game  
+
 
 
 
