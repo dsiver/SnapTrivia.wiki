@@ -28,7 +28,8 @@ Rules page content added - Kristi Chastain
 Made changes to game wheel - Bill Cahill  
 Question / Subject database - Bill Cahill  
 Views / controllers for questions created - Bill Cahill  
-Passing data from spin wheel to controllers for subject - Bill Cahill 
+Passing data from spin wheel to controllers for subject - Bill Cahill  
+Account Management - Completed (moved up from Milestone 3) - David Siver  
 
 Items added not from original timeline:  
 Codeship / Heroku implemented - Kristi Chastain  
@@ -36,11 +37,14 @@ Transition to Postgresql for Heroku compatibility - Kristi Chastain
 
 
 Items still pending - adjustments to timeline  
-Achievements  
-Start question database  
-Implement leveling criteria  
-Implement power-up  
-Quit/resign a game  
+Achievements - Move to Milestone 4  
+Implement leveling criteria - Move to Milestone 4  
+Implement power-ups - Move to Milestone 4
+Quit/resign a game - Move to Milestone 3
+Question answer / timer - Move to Milestone 3  
+
+Several milestone 2 items were moved to Milestone 3 or 4 as they are dependent on completion of the basic game functionality which is still in process.
+
 
 
 
