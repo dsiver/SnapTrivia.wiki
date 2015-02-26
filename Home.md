@@ -33,6 +33,7 @@ Account Management - Completed (moved up from Milestone 3) - David Siver
 
 Items added not from original timeline:  
 Codeship / Heroku implemented - Kristi Chastain  
+https://snaptrivia.herokuapp.com/  
 Transition to Postgresql for Heroku compatibility - Kristi Chastain  
 
 
