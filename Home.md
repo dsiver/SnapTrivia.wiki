@@ -29,6 +29,7 @@ Game wheel identifies category on spin completion - Bill Cahill
 
 Items added not from original timeline:  
 Codeship / Heroku implemented - Kristi Chastain  
+Transition to Postgresql for Heroku compatibility - Kristi Chastain  
 
 
 Items still pending - adjustments to timeline  
