@@ -20,7 +20,7 @@ Changed root to Welcome page - Kristi Chastain
 
 
 #### Milestone 2 - Progress
-Facebook / Google+ login functioning, but not open to public yet - David Siver  
+Facebook / Google+ login functioning - David Siver  
 Email signup / login functioning - David Siver  
 Admin / Reviewer pages added - David Siver  
 Mobile view partially functioning - Kristi Chastain  
