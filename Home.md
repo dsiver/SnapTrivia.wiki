@@ -39,7 +39,7 @@ Transition to Postgresql for Heroku compatibility - Kristi Chastain
 Items still pending - adjustments to timeline  
 Achievements - Move to Milestone 4  
 Implement leveling criteria - Move to Milestone 4  
-Implement power-ups - Move to Milestone 4
+Implement power-ups - Move to Milestone 4  
 Quit/resign a game - Move to Milestone 3
 Question answer / timer - Move to Milestone 3  
 
