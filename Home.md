@@ -24,9 +24,11 @@ Facebook / Google+ login functioning, but not open to public yet - David Siver
 Email signup / login functioning - David Siver  
 Admin / Reviewer pages added - David Siver  
 Mobile view partially functioning - Kristi Chastain  
-Codeship / Heroku implemented - Kristi Chastain  
 Rules page content added - Kristi Chastain  
 Game wheel identifies category on spin completion - Bill Cahill  
+
+Items added not from original timeline:  
+Codeship / Heroku implemented - Kristi Chastain  
 
 
 Items still pending - adjustments to timeline  
