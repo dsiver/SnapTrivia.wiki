@@ -40,7 +40,7 @@ Items still pending - adjustments to timeline
 Achievements - Move to Milestone 4  
 Implement leveling criteria - Move to Milestone 4  
 Implement power-ups - Move to Milestone 4  
-Quit/resign a game - Move to Milestone 3
+Quit/resign a game - Move to Milestone 3  
 Question answer / timer - Move to Milestone 3  
 
 Several milestone 2 items were moved to Milestone 3 or 4 as they are dependent on completion of the basic game functionality which is still in process.
