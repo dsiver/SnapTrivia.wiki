@@ -20,6 +20,20 @@ Changed root to Welcome page - Kristi Chastain
 
 
 #### Milestone 2 - Progress
+Facebook / Google+ login functioning, but not open to public yet - David Siver  
+Email signup / login functioning - David Siver  
+Admin / Reviewer pages added - David Siver  
+Mobile view partially functioning - Kristi Chastain  
+Codeship / Heroku implemented - Kristi Chastain  
+Game wheel identifies category on spin completion - Bill Cahill  
+
+
+Items still pending - adjustments to timeline  
+Achievements  
+Start question database  
+Implement leveling criteria  
+Implement power-up
+Quit/resign a game  
 
 
 
