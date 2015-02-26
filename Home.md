@@ -25,7 +25,10 @@ Email signup / login functioning - David Siver
 Admin / Reviewer pages added - David Siver  
 Mobile view partially functioning - Kristi Chastain  
 Rules page content added - Kristi Chastain  
-Game wheel identifies category on spin completion - Bill Cahill  
+Made changes to game wheel - Bill Cahill  
+Question / Subject database - Bill Cahill  
+Views / controllers for questions created - Bill Cahill  
+Passing data from spin wheel to controllers for subject - Bill Cahill 
 
 Items added not from original timeline:  
 Codeship / Heroku implemented - Kristi Chastain  
