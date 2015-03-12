@@ -44,10 +44,23 @@ Implement power-ups - Move to Milestone 4
 Quit/resign a game - Move to Milestone 3  
 Question answer / timer - Move to Milestone 3  
 
-Several milestone 2 items were moved to Milestone 3 or 4 as they are dependent on completion of the basic game functionality which is still in process.
+Several milestone 2 items were moved to Milestone 3 or 4 as they are dependent on completion of the basic game functionality which is still in process.  
 
+####Milestone 3 Progress
+Modal question page displays - Bill Cahill  
+Category spinner chooses correct question based (except bonus) - Bill Cahill  
+Question timer - Bill Cahill  
+Added 6 questions (1 per category) to Question DB - Kristi Chastain  
 
-
+Items still pending - adjustments to timeline:  
+Player vs Player functionality - Milestone 4  
+Bonus category - player piece selection - Milestone 4   
+Quit / resign a game - Milestone 4  
+Rewards / Challenge system - Milestone 4  
+Rankings / stats - Milestone 4  
+Question approval - Milestone 4  
+Allow player to rate questions - Milestone 4  
+Choose opponent - Milestone 4  
 
 
 #### Resources
