@@ -62,6 +62,30 @@ Question approval - Milestone 4
 Allow player to rate questions - Milestone 4  
 Choose opponent - Milestone 4  
 
+####Milestone 4  
+Basis for achievements added - 1 achievement in: Kristi  
+Placeholder for advertising visible on localhost - not available on production - Kristi  
+Changed home page to main game page instead of "welcome" - Kristi  
+Modified CSS for game page - Kristi  
+Moved navigation links for Rules and Game page - to Main navigation strip at top of page - Kristi  
+In-house messaging system created - David
+Reviewers notified of newly created Questions that are pending approval - David  
+Reviewers taken directly to the Question in the Dashboard from system message - David  
+Reviewers do not have to edit Question properties to approve them, simply check to approve - David  
+Users can message Admin to request for Reviewer role - David  
+Admin can go directly to the User in the Dashboard to approve Reviewer request from message - David  
+
+
+Items still pending - adjustments to timeline:  
+Need to add remaining 4 achievements - need game stats generated to create them  
+Need to add powerups  
+Player search  
+Allow players to rate questions  
+Finish player vs player functionality  
+Challenges 
+Bonus round  
+Rankings - Stats  
+Quit - resign a game  
 
 #### Resources
 Website used with great instructions for making installation of Postgres hassle free:
