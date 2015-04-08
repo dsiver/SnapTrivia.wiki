@@ -94,3 +94,4 @@ Website used with great instructions for making installation of Postgres hassle 
 Codeship: https://codeship.com/  
 Heroku: http://www.heroku.com/  
 Heroku Toolbelt: https://toolbelt.heroku.com/  
+Bootstrap snippets: http://bootsnip.com/  
