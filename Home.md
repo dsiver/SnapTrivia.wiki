@@ -59,6 +59,10 @@ Testing was performed using existing test infrastructure in Ruby on Rails. These
 #### Messaging
 * Messages flag denoting 'read' or 'unread' does not work 100% of the time.  
 
+
+***
+
+
 #### Milestone 1 - Progress 
 User types (Admin, Reviewer, User) - David Siver  
 Game Page & Login Page created - David Siver  
