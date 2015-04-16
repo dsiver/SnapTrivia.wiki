@@ -58,10 +58,10 @@ Testing was performed using existing test infrastructure in Ruby on Rails. These
 
 #### Messaging
 * Messages flag denoting 'read' or 'unread' does not work 100% of the time.  
+  
+  
+  
 
-  
-  
-  
 ***
   
   
