@@ -41,6 +41,7 @@ admin@admin.com,   12345678
 * Pictures only display for Google+ / Facebook (something to do with Heroku won't allow uploading of pictures to standard user accounts)  
 
 ####Statistics  
+* Achievements missing  
 * Record vs specific opponent started - not completed  
 * Weekly & Monthly site statistics missing
 
