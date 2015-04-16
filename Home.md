@@ -33,6 +33,7 @@ Testing was performed using existing test infrastructure in Ruby on Rails. These
 ### Known Bugs  
 #### Gameplay  
 * Refresh of game page duplicates game in database  
+
 #### Messaging
 * Messages flag denoting 'read' or 'unread' does not work 100% of the time.  
 
