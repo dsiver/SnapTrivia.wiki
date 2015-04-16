@@ -13,8 +13,12 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)  
 ###Installation Notes:  
 1. Open terminal window and navigate to root folder of application  
-2. Run bundle install to install missing gems: bundle install  
-3. Start rails server: rails s  
+2. Run bundle install to install missing gems: bundle install 
+3. Set up database:  
+    1. Rake db:drop  
+    2. Rake db:create  
+    3. Rake db:seed   
+4. Start rails server: rails s  
 
 ### Admin Acct  
 admin@admin.com,   12345678  
@@ -25,6 +29,7 @@ admin@admin.com,   12345678
 
 ### Bugs & Missing Features  
 #### Game  
+* Allow players to submit question implemented, but screen hangs up after submission, so the link has been excluded from access  
 * Allow players to rate questions missing  
 * Leveling missing  
 * Question presented based on user level missing  
