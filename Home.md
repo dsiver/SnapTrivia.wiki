@@ -20,8 +20,30 @@ Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)
 admin@admin.com,   12345678  
 
 ### Additional User Accts   
-1. tinkerbell@disney.org, password  
-2. leonardo@tmnt.org, password  
+* tinkerbell@disney.org, password  
+* leonardo@tmnt.org, password  
+
+### Bugs & Missing Features  
+#### Game  
+* Allow players to submit questions for review missing  
+* Allow players to rate questions missing  
+* Leveling missing  
+* Question presented based on user level missing  
+* Challenges started, but not completed
+* Power-ups missing  
+* Sounds missing  
+
+#### Game Management  
+* Search for user missing  
+* Resign from active game missing  
+
+#### Account Management  
+* User location missing  
+* Pictures only display for Google+ / Facebook (something to do with Heroku won't allow uploading of pictures to standard user accounts)  
+
+####Statistics  
+* Record vs specific opponent started - not completed  
+* Weekly & Monthly site statistics missing
 
 
 ### Testing 
