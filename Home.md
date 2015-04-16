@@ -11,10 +11,16 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 
 # Final Submission  
 Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)  
-Installation Notes:  
+###Installation Notes:  
 1. Open terminal window and navigate to root folder of application  
 2. Run bundle install to install missing gems: bundle install  
 3. Start rails server: rails s  
+### Admin Acct  
+admin@admin.com,   12345678  
+### Additional User Accts   
+1. tinkerbell@disney.org, password  
+2. leonardo@tmnt.org, password  
+
 
 ### Testing 
 #### Method Used  
@@ -25,6 +31,7 @@ Testing was performed using existing test infrastructure in Ruby on Rails. These
 ### Known Bugs  
 #### Gameplay  
 * Refresh of game page duplicates game in database  
+#### Messaging
 * Messages flag denoting 'read' or 'unread' does not work 100% of the time.  
 
 #### Milestone 1 - Progress 
