@@ -10,7 +10,11 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 ####[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)
 
 # Final Submission  
-[Application URL](https://snaptrivia.herokuapp.com)
+Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)  
+Installation Notes:  
+1. Open terminal window and navigate to root folder of application
+2. Run bundle install to install missing gems: bundle install
+3. Start rails server: rails s
 
 ### Testing 
 #### Method Used  
