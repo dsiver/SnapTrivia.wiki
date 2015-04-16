@@ -9,6 +9,9 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 
 ####[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)
 
+#### Final Submission  
+
+
 #### Milestone 1 - Progress 
 User types (Admin, Reviewer, User) - David Siver  
 Game Page & Login Page created - David Siver  
