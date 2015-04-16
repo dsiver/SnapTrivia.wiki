@@ -25,7 +25,6 @@ admin@admin.com,   12345678
 
 ### Bugs & Missing Features  
 #### Game  
-* Allow players to submit questions for review missing  
 * Allow players to rate questions missing  
 * Leveling missing  
 * Question presented based on user level missing  
