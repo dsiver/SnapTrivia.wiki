@@ -21,6 +21,7 @@ Installation Notes:
 Testing was performed using existing test infrastructure in Ruby on Rails. These tests utilize ActiveSupport::TestCase and are located in test/models/. The name of the test corresponds with the name of the model. For example: a test of a Challenge model would be 'challenge_test.rb'.  
 * When a particular class method was created, test cases were designed to ensure the method functioned as prescribed.  
 * These tests can be run from the console by typing 'rake test:models'.  
+
 ### Known Bugs  
 #### Gameplay  
 * Refresh of game page duplicates game in database  
