@@ -29,7 +29,6 @@ admin@admin.com,   12345678
 
 ### Bugs & Missing Features  
 #### Game  
-* Allow players to submit question implemented, but screen hangs up after submission, so the link has been excluded from access  
 * Allow players to rate questions missing  
 * Leveling missing  
 * Question presented based on user level missing  
