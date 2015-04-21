@@ -34,16 +34,11 @@ admin@admin.com,   12345678
 * Leveling missing  
 * Question presented based on user level missing  
 * Challenges started, but not completed
-* Power-ups missing  
-* Sounds missing  
+* Power-ups missing   
 
 #### Game Management  
-* Search for user missing  
-* Resign from active game missing  
-
-#### Account Management  
-* User location missing  
-* Pictures only display for Google+ / Facebook (something to do with Heroku won't allow uploading of pictures to standard user accounts)  
+* Search for user missing   
+  
 
 ####Statistics  
 * Achievements missing  
