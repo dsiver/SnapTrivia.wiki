@@ -12,6 +12,14 @@
 
 # Tests  
 
+### active?  
+- true if game_status is Game::ACTIVE    
+- false if game_status is Game::GAME_OVER  
+
+### finished?  
+- false if game_status is Game::ACTIVE    
+- true if game_status is Game::GAME_OVER  
+
 ### normal_round?  
 - true if 3 correct and no challenge  
 - false if 3 correct and challenge attribute changed  
@@ -20,6 +28,15 @@
 - false after 1st and 2nd correct in normal round  
 - true after 3rd correct in normal round  
 - false after 4th correct question in normal round  
+
+### player1_trophies  
+- returns as expected according to game attributes  
+
+### player2_trophies  
+- returns as expected according to game attributes  
+
+### get_available_trophies(user_id)  
+- returns the trophies the player is missing according to user_id  
 
 ### can_challenge?  
 The tests for trophies include:  
