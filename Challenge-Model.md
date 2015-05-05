@@ -5,7 +5,7 @@ If created calling only Challenge.new, id attributes will default to 0, except f
 
 ## Instance Methods  
 
-#### generate_question_ids  
+    #### generate_question_ids  
 Gets a random question by each category and sets all of its id attributes accordingly.  
 
 #### apply_question_result(user_id, result, bonus_flag, question_number)  
