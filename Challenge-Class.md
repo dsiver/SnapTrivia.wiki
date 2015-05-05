@@ -21,6 +21,8 @@ Gets a random question by each category and sets all of its id attributes accord
 
 # Tests  
 
+## Instance Methods  
+
 ### challenger_winner?  
 * true if 1v0, 6v1  
 * false if 0v1, 1v1  
