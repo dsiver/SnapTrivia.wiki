@@ -21,7 +21,27 @@ Gets a random question by each category and sets all of its id attributes accord
 
 # Tests  
 
-### apply_question_results  
+### challenger_winner?  
+* true if 1v0, 6v1  
+* false if 0v1, 1v1  
+
+### opponent_winner?  
+* true if 0v1  
+* false if 1v0  
+* false if tie  
+
+### tie?  
+* true if 0v0  
+
+### winner?  
+* true if challenger or opponent scores higher  
+* false if tie  
+
+### set_winner  
+* winner_id == challenger_id  
+
+### add_correct_answer(user_id)  
+* increments both challenger and opponent scores  
 
 #### challenger_correct  
 * 1 after 1st question correct  
@@ -43,6 +63,8 @@ Gets a random question by each category and sets all of its id attributes accord
 * Challenge::RESULT_WINNER  
     * returned after opponent gets bonus question correct  
     * returned after opponent gets 6th question incorrect  
+
+### apply_challenge_result(user_id, result, bonus_flag, question_number)
 
 #### raises error when  
 * question number does not match counter  
