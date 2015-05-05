@@ -19,6 +19,7 @@ The tests for trophies include:
 * challenger has nothing to win  
 
 ### get_wagerable_trophies & get_winnable_trophies  
+Tests for trophies include when:  
 * none in common
 * one in common
 * some in common
