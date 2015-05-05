@@ -87,3 +87,4 @@ Gets a random question by each category and sets all of its id attributes accord
 * using apply_question_results  
     * incremented by 1 from 1 - 6 times with either Question::CORRECT or Question::INCORRECT for challenger and opponent with Game::BONUS_FALSE  
     * == 7 after opponent gets 6 questions followed by Game::BONUS_TRUE  
+
