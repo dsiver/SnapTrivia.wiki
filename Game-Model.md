@@ -17,6 +17,8 @@
 - false if 3 correct and challenge attribute changed  
 
 ### bonus?  
+- false after 1st and 2nd correct in normal round  
+- true after 3rd correct in normal round  
 - false after 4th correct question in normal round  
 
 ### can_challenge?  
@@ -41,7 +43,7 @@ Tests for trophies include:
 - ends player's turn according to user_id  
 
 ### end_game  
-untested  
+- sets game_status attribute to Game::GAME_OVER  
 
 ### give_trophy(subject, user_id)  
 - attribute answers_correct resets after method call  
@@ -60,3 +62,7 @@ untested
 ### apply_challenge_results  
 - trophies stay in place if there is a tie  
 - awards/removes appropriate player trophies when there is a winner  
+
+### player_wins?(user_id)  
+- true if user_id matches player with most trophies  
+- false if does not match  
