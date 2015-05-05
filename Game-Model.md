@@ -1,32 +1,62 @@
 # Summary  
 
+## Available Constants  
+- GAME_OVER: game_status attribute after game has ended  
+- ACTIVE: game_status attribute if game is ongoing  
+- BONUS_FALSE: bonus attribute value if normal round  
+- BONUS_TRUE: bonus attribute value if bonus round  
+
 ## Creation  
 
 ## Instance Methods  
 
 # Tests  
 
-### can_challenge?  
+### normal_round?  
+- true if 3 correct and no challenge  
+- false if 3 correct and challenge attribute changed  
 
-The tests for trophies include:
-* for none
-* each has the same
-* each has 1, both different
-* each has multiple, all same
-* each has multiple, all different
-* each has multiple, some different
-* challenger has nothing to wager
-* challenger has nothing to win  
+### bonus?  
+- false after 4th correct question in normal round  
+
+### can_challenge?  
+The tests for trophies include:  
+- for none
+- each has the same
+- each has 1, both different
+- each has multiple, all same
+- each has multiple, all different
+- each has multiple, some different
+- challenger has nothing to wager
+- challenger has nothing to win  
 
 ### get_wagerable_trophies & get_winnable_trophies  
-Tests for trophies include when:  
-* none in common
-* one in common
-* some in common
-* all in common  
+Tests for trophies include:  
+- none in common
+- one in common
+- some in common
+- all in common  
+
+### end_round(user_id)  
+- ends player's turn according to user_id  
+
+### end_game  
+untested  
+
+### give_trophy(subject, user_id)  
+- attribute answers_correct resets after method call  
+- gives both players the correct trophy    
 
 ### take_trophy(subject, user_id)  
+- takes trophy from either player  
 
-### play_challenge  
+### apply_to_normal_round(subject, user_id, result)  
+- increments answers_correct for 1st three questions, resets to 0 after 4th  
+- bonus remains false from 1 - 2 correct, and changes back after 4th correct  
+- ends round after question answered incorrectly for either player  
+- gives trophy to appropriate player after 4th question correct  
+- ends game when player wins  
 
 ### apply_challenge_results  
+- trophies stay in place if there is a tie  
+- awards/removes appropriate player trophies when there is a winner  
