@@ -43,28 +43,7 @@ Gets a random question by each category and sets all of its id attributes accord
 ### add_correct_answer(user_id)  
 * increments both challenger and opponent scores  
 
-#### challenger_correct  
-* 1 after 1st question correct  
-* 0 after 1st question incorrect  
-
-#### opponent_correct  
-* 0 after challenger turn  
-* 1 after 1st question correct  
-* 7 after 6 correct in a row followed by bonus question  
-
-#### return value  
-* Challenge::RESULT_OPPONENT_TURN  
-    * not returned after bonus question correct  
-    * returned after challenger's 6th question  
-* Challenge::RESULT_TIE  
-    * not returned after opponent gets bonus question correct  
-    * not returned after opponent answers 6th question incorrectly  
-    * returned if tie  
-* Challenge::RESULT_WINNER  
-    * returned after opponent gets bonus question correct  
-    * returned after opponent gets 6th question incorrect  
-
-### apply_challenge_result(user_id, result, bonus_flag, question_number)
+### apply_challenge_result(user_id, result, bonus_flag, question_number)  
 
 #### raises error when  
 * question number does not match counter  
@@ -75,6 +54,15 @@ Gets a random question by each category and sets all of its id attributes accord
 
 #### nothing is raised when  
 * opponent gets 7th question while bonus is true  
+
+#### challenger_correct  
+* 1 after 1st question correct  
+* 0 after 1st question incorrect  
+
+#### opponent_correct  
+* 0 after challenger turn  
+* 1 after 1st question correct  
+* 7 after 6 correct in a row followed by bonus question  
 
 #### winner_id  
 * == opponent_id  
