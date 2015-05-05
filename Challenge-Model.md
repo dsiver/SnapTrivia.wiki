@@ -74,17 +74,16 @@ Gets a random question by each category and sets all of its id attributes accord
     * after opponent answers bonus question incorrectly  
     * 1v0, 6v5  
 
-#### get_total_correct  
-* using challenger_id  
-    * checked against actual score  
-    * not opponent's  
-* using opponent_id  
-    * actual score  
-    * not challenger's  
-
 #### counter  
 * == 0 after initialization
 * using apply_question_results  
     * incremented by 1 from 1 - 6 times with either Question::CORRECT or Question::INCORRECT for challenger and opponent with Game::BONUS_FALSE  
     * == 7 after opponent gets 6 questions followed by Game::BONUS_TRUE  
 
+### get_total_correct  
+* using challenger_id  
+    * checked against actual score  
+    * not opponent's  
+* using opponent_id  
+    * actual score  
+    * not challenger's  
