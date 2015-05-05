@@ -32,6 +32,18 @@ Gets a random question by each category and sets all of its id attributes accord
 
 # Tests  
 
+## Class Methods  
+
+### get_ongoing_challenge(game_id, challenger_id, opponent_id)  
+- returns appropriate challenge  
+    - if multiple challenges exist  
+    - if a game has multiple challenges  
+
+### get_ongoing_challenge_by_game(game_id)  
+- returns appropriate challenge  
+    - if multiple challenges exist  
+    - if a game has multiple challenges  
+
 ## Instance Methods  
 
 ### challenger_winner?  
