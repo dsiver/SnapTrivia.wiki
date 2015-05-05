@@ -49,6 +49,14 @@ The tests for trophies include:
 - challenger has nothing to wager
 - challenger has nothing to win  
 
+### set_challenge  
+- returns  
+    - true if no ongoing challenge exists or existing challenges ended 
+    - false if an ongoing challenge exists  
+- effects on Game.challenge attribute  
+    - Challenge::CHALLENGE_YES when no ongoing challenge  
+    - remains same if ongoing challenge  
+
 ### get_wagerable_trophies & get_winnable_trophies  
 Tests for trophies include:  
 - none in common
