@@ -1,3 +1,24 @@
+# Summary  
+
+## Creation  
+If created calling only Challenge.new, id attributes will default to 0, except for question ids (generated randomly on its own). Can be created via Challenge.new while passing in params for all attributes, but generation of question ids should be left to the object itself.
+
+## Instance Methods  
+
+#### generate_question_ids  
+Gets a random question by each category and sets all of its id attributes accordingly.  
+
+#### apply_question_result(user_id, result, bonus_flag, question_number)  
+* params  
+    * user_id: the id of the user answering the question. Typically the current user  
+    * result: needs to be a constant from the Question object. Question::INCORRECT or Question::CORRECT  
+    * bonus_flag: needs to be a constant from the Game object. Game::BONUS_TRUE or Game::BONUS_FALSE  
+    * question_number: should be an int value 1 - 7  
+* return value  
+    * Challenge::RESULT_OPPONENT_TURN after the challenger answers the 6th question.
+    * Challenge::RESULT_TIE if there is a tie after each player gets the first 6 questions  
+    * Challenge::RESULT_WINNER if there is a winner. This does not return the winner's id.
+
 # Tests  
 
 ### apply_question_results  
