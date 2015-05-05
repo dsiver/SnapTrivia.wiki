@@ -50,7 +50,7 @@ Tests for trophies include:
 - gives both players the correct trophy    
 
 ### take_trophy(subject, user_id)  
-- takes trophy from either player  
+- takes trophy from appropriate player  
 
 ### apply_to_normal_round(subject, user_id, result)  
 - increments answers_correct for 1st three questions, resets to 0 after 4th  
