@@ -3,6 +3,9 @@
 ## Available Constants  
 - CORRECT: should be used to indicate when a question has been answered correctly  
 - INCORRECT: should be used to indicate when a question has been answered incorrectly  
+- EXTRA_TIME: use when requesting extra time to answer the question  
+- REMOVE_WRONG_ANSWERS: use when requesting to remove two wrong answers  
+- SKIP_QUESTION: use when requesting to skip a particular question 
 
 ## Creation  
 
