@@ -21,4 +21,4 @@ None
 - is increased by one when called on a User  
 
 ### use_extra_time, use_skip_question, use_remove_wrong_answer  
-- decreases by 1   
+- decreases by by one when called on a User  
