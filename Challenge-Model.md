@@ -110,3 +110,6 @@ Gets a random question by each category and sets all of its id attributes accord
 - using opponent_id  
     - actual score  
     - not challenger's  
+
+### get_question_id_by_counter  
+- returns id's of questions by subject, in alphabetical order from 1-6, and a random question at 7  
