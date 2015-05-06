@@ -12,6 +12,8 @@
 
 # Tests  
 
+## Instance Methods  
+
 ### active?  
 - true if game_status is Game::ACTIVE    
 - false if game_status is Game::GAME_OVER  
