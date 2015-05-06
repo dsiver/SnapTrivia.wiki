@@ -10,6 +10,24 @@ None
 ### apply_question_results(subject, result)  
 - increments User's correct and total count by 1 for the subject passed as a parameter if result is Question::CORRECT  
 
+### give_extra_time  
+- gives the user 1 extra time bonus  
+
+### use_extra_time  
+- takes 1 extra time bonus from user  
+
+### give_remove_wrong_answers  
+- gives the user 1 remove wrong answers bonus  
+
+### use_remove_wrong_answers  
+- takes 1 remove wrong answers bonus from user  
+
+### give_skip_question  
+- gives the user 1 skip question bonus  
+
+### use_skip_question  
+- takes 1 skip question bonus from user  
+
 ### give_power_up(type)  
 - gives a particular user 1 power up for the given type  
 
