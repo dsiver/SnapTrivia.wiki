@@ -17,8 +17,8 @@ the maximum number of questions if no tie breaker
 the maximum number of questions a challenger is allowed to answer  
 - MAX_NUM_QUESTIONS_OPPONENT:  
 the maximum number of questions an opponent can answer including tie breaker  
-- TIE_ID_FLAG:  
-value of Challenge's winner_id attribute if tie  
+- DEFAULT_WINNER_ID:  
+value of Challenge's winner_id attribute at creation and if tie  
 
 ## Creation  
 If created calling only Challenge.new, id attributes will default to 0, except for question ids (generated randomly on its own). Can be created via Challenge.new while passing in params for all attributes, but generation of question ids should be left to the object itself.
