@@ -21,7 +21,14 @@ the maximum number of questions an opponent can answer including tie breaker
 value of Challenge's winner_id attribute at creation and if tie  
 
 ## Creation  
-If created calling only Challenge.new, id attributes will default to 0, except for question ids (generated randomly on its own). Can be created via Challenge.new while passing in params for all attributes, but generation of question ids should be left to the object itself.
+Utilize the create_challenge instance method  
+
+## Class Methods  
+
+#### create_challenge(game_id, challenger_id, opponent_id, wager, prize)  
+- game_id, challenger_id, and opponent_id should be integers > 0  
+- wager and prize should be 'trophies' awarded to players pertaining to Question subjects  
+https://github.com/dsiver/SnapTrivia/wiki/Subject-Model
 
 ## Instance Methods  
 
