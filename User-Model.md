@@ -35,6 +35,9 @@ None
 - removes one power up from the user by given type  
 
 ### power_ups(type)  
+- params:  
+    - constants in Question  
+https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
 - returns the number of power ups a user has by type  
 
 ### user_messages  
