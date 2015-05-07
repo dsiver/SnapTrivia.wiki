@@ -1,10 +1,14 @@
 # Summary  
 
 ## Available Constants  
-- GAME_OVER: game_status attribute after game has ended  
-- ACTIVE: game_status attribute if game is ongoing  
-- BONUS_FALSE: bonus attribute value if normal round  
-- BONUS_TRUE: bonus attribute value if bonus round  
+- GAME_OVER:  
+game_status attribute after game has ended  
+- ACTIVE:  
+game_status attribute if game is ongoing  
+- BONUS_FALSE:  
+bonus attribute value if normal round  
+- BONUS_TRUE:  
+bonus attribute value if bonus round  
 
 ## Creation  
 
