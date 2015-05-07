@@ -29,9 +29,15 @@ None
 - takes 1 skip question bonus from user  
 
 ### give_power_up(type)  
+- params:  
+    - constants in Question  
+https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
 - gives a particular user 1 power up for the given type  
 
 ### take_power_up(type)  
+- params:  
+    - constants in Question  
+https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
 - removes one power up from the user by given type  
 
 ### power_ups(type)  
