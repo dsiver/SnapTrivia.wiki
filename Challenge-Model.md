@@ -1,15 +1,24 @@
 # Summary  
 
 ## Available Constants  
-- CHALLENGE_YES: can be used as a signal by other models to indicate an ongoing challenge  
-- CHALLENGE_NO: can be used as a signal by other models to indicate no challenge is ongoing  
-- RESULT_OPPONENT_TURN: returned when the challenger's turn is over  
-- RESULT_TIE: returned if both player's scores are the same  
-- RESULT_WINNER: returned if either player wins  
-- MAX_NUM_QUESTIONS_NO_BONUS: the maximum number of questions if no tie breaker  
-- MAX_NUM_QUESTIONS_CHALLENGER: the maximum number of questions a challenger is allowed to answer  
-- MAX_NUM_QUESTIONS_OPPONENT: the maximum number of questions an opponent can answer including tie breaker  
-- TIE_ID_FLAG: value of Challenge's winner_id attribute if tie  
+- CHALLENGE_YES:  
+can be used as a signal by other models to indicate an ongoing challenge  
+- CHALLENGE_NO:  
+can be used as a signal by other models to indicate no challenge is ongoing  
+- RESULT_OPPONENT_TURN:  
+returned when the challenger's turn is over  
+- RESULT_TIE:  
+returned if both player's scores are the same  
+- RESULT_WINNER:  
+returned if either player wins  
+- MAX_NUM_QUESTIONS_NO_BONUS:  
+the maximum number of questions if no tie breaker  
+- MAX_NUM_QUESTIONS_CHALLENGER:  
+the maximum number of questions a challenger is allowed to answer  
+- MAX_NUM_QUESTIONS_OPPONENT:  
+the maximum number of questions an opponent can answer including tie breaker  
+- TIE_ID_FLAG:  
+value of Challenge's winner_id attribute if tie  
 
 ## Creation  
 If created calling only Challenge.new, id attributes will default to 0, except for question ids (generated randomly on its own). Can be created via Challenge.new while passing in params for all attributes, but generation of question ids should be left to the object itself.
