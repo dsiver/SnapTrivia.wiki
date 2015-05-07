@@ -38,7 +38,8 @@ None
 - params:  
     - constants in Question  
 https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
-- returns the number of power ups a user has by type  
+- returns  
+the number of power ups a user has by type  
 
 ### user_messages  
 - returns a collection of the user's read and unread messages  
