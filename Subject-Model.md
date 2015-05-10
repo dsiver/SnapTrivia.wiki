@@ -1,13 +1,20 @@
 # Summary  
 
 ## Available Constants  
-- Use the following for declaring the subject of an object  
+- Use the following to access the subject of an object  
     - ART  
     - ENTERTAINMENT  
     - GEOGRAPHY  
     - HISTORY  
     - SCIENCE  
     - SPORTS  
+- Use the following to access the icon of a subject  
+    - ART_ICON  
+    - ENTERTAINMENT_ICON  
+    - GEOGRAPHY_ICON  
+    - HISTORY_ICON  
+    - SCIENCE_ICON  
+    - SPORTS_ICON  
 
 ## Creation  
 
