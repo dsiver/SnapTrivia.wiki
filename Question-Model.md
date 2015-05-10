@@ -7,7 +7,11 @@
 - For Question related power ups  
     - EXTRA_TIME: use when requesting extra time to answer the question  
     - REMOVE_WRONG_ANSWERS: use when requesting to remove two wrong answers  
-    - SKIP_QUESTION: use when requesting to skip a particular question 
+    - SKIP_QUESTION: use when requesting to skip a particular question  
+- For difficulty  
+    - DIFFICULTY_LOW  
+    - DIFFICULTY_MEDIUM  
+    - DIFFICULTY_HIGH  
 
 ## Creation  
 
