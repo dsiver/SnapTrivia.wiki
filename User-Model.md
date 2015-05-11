@@ -8,7 +8,13 @@ None
 ## Instance Methods  
 
 ### apply_question_results(subject, result)  
-- increments User's correct and total count by 1 for the subject passed as a parameter if result is Question::CORRECT  
+- increments User's total count by 1 and correct attribute for the subject passed as a parameter if result is Question::CORRECT  
+- levels up the player if the result is Question::CORRECT  
+- possibly gives an Achievement based upon their level  
+
+### apply_game_result(game_id)  
+- updates user's total_games and total_wins attributes accordingly  
+- possibly gives achievement based upon total_wins  
 
 ### give_extra_time, give_remove_wrong_answers, give_skip_question  
 - gives the user 1 of the related power up  
@@ -37,6 +43,22 @@ https://github.com/dsiver/SnapTrivia/wiki/Question-Model
 https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
 - returns:  
 the number of power ups a user has by type  
+
+### give_badge  
+- gives possible Achievement based upon level  
+
+### has_badge(badge_id)  
+- true/false based upon presence of related badge  
+
+### experience_level  
+- returns  
+    - User::BEGINNER if level 1 - 10  
+    - User::INTERMEDIATE if level 11 - 20  
+    - User::ADVANCED if level 21 - 30  
+    - User::EXPERT if level 31 and up  
+
+### give_winner_trophy  
+- gives an Achievement based upon number of total_wins  
 
 ### user_messages  
 - returns:  
