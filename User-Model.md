@@ -28,6 +28,9 @@ None
 ### use_skip_question  
 - takes 1 skip question bonus from user  
 
+### has_extra_time?, has_remove_wrong_answers?, has_skip_question?  
+- true/false based upon presence of power up  
+
 ### give_power_up(type)  
 - params:  
     - constants in Question  
