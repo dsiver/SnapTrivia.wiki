@@ -1,7 +1,10 @@
 # Summary  
 
 ## Available Constants  
-None
+- NEW_LEVEL, SAME_LEVEL  
+used to denote or check if a user has leveled up  
+- BEGINNER, INTERMEDIATE, ADVANCED, EXPERT  
+used to denote the user's experience level
 
 ## Creation  
 
