@@ -15,6 +15,29 @@
 
 ## Creation  
 
+## Class Methods  
+
+### questions_by_difficulty(level, subject)  
+- params:  
+    - level = DIFFICULTY constants in Question model  
+https://github.com/dsiver/SnapTrivia/wiki/Question-Model  
+    - subject = Constants in Subject Model  
+https://github.com/dsiver/SnapTrivia/wiki/Subject-Model
+
+- returns:  
+All questions based upon that difficulty level and subject  
+
+### questions_by_user_experience(experience_level, subject)  
+- params:  
+    - constants in User model  
+https://github.com/dsiver/SnapTrivia/wiki/User-Model  
+- returns:
+    - questions by experience level of user
+    - BEGINNER 3/4 chance DIFFICULTY_LOW, 1/4 chance DIFFICULTY_MEDIUM  
+    - INTERMEDIATE 3/4 chance DIFFICULTY_MEDIUM, 1/4 chance DIFFICULTY_LOW  
+    - ADVANCED 3/4 chance DIFFICULTY_MEDIUM, 1/4 chance DIFFICULTY_HIGH  
+    - EXPERT 3/4 chance DIFFICULTY_HIGH, 1/4 chance DIFFICULTY_MEDIUM  
+  
 ## Instance Methods  
 
 # Tests  
