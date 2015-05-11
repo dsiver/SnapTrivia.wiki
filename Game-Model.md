@@ -9,8 +9,14 @@ game_status attribute if game is ongoing
 bonus attribute value if normal round  
 - BONUS_TRUE:  
 bonus attribute value if bonus round  
+- WINNER:  
+can be used to signal a winner  
+- LOSER:  
+can be used to signal a winner  
 
 ## Creation  
+
+## Class Methods  
 
 ## Instance Methods  
 
