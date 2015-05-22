@@ -36,4 +36,5 @@
 
 ### Accessing  
 To access these constants, prefix the name with Merit::BadgeRules.  
+
 For example: If you want to display the trophy icon for the particular Achievement on a page, type Merit::BadgeRules::EXPERT_ICON.
