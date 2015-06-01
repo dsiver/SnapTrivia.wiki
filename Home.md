@@ -7,11 +7,10 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 - Kristi Chastain
 - David Siver
 
-####[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)
+[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)
+[Final Version](https://github.com/dsiver/SnapTrivia/wiki/Final-Version)  
+[SnapTrivia Website](https://snaptrivia.herokuapp.com/)  
 
-####[Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)
-url: [Final Version](https://github.com/dsiver/SnapTrivia/wiki/Final-Version)  
-Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)  
 ###Installation Notes:  
 1. Open terminal window and navigate to root folder of application  
 2. Run bundle install to install missing gems: bundle install 
@@ -34,3 +33,4 @@ Codeship: https://codeship.com/
 Heroku: http://www.heroku.com/  
 Heroku Toolbelt: https://toolbelt.heroku.com/  
 Bootstrap snippets: http://bootsnip.com/  
+[Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)
