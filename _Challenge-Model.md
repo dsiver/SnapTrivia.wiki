@@ -106,18 +106,18 @@ Gets a random `Question` by each category and sets all of its id attributes acco
 - 7 after 6 correct in a row followed by bonus `Question`  
 
 #### `winner_id`  
-- `== opponent_id`  
+- `==` `opponent_id`  
     - after opponent answers bonus `Question` correctly  
     - 0v1, 5v6  
-- `== challenger_id`  
+- `==` `challenger_id`  
     - after opponent answers bonus `Question` incorrectly  
     - 1v0, 6v5  
 
 #### `counter`  
-- == 0 after initialization
+- `==` `0` after initialization
 - using `apply_question_results`  
     - incremented by 1 from 1 - 6 times with either `Question::CORRECT` or `Question::INCORRECT` for challenger and opponent with `Game::BONUS_FALSE`  
-    - == 7 after opponent gets 6 `Questions` followed by `Game::BONUS_TRUE`  
+    - `==` `7` after opponent gets 6 `Questions` followed by `Game::BONUS_TRUE`  
 
 ### `get_total_correct`  
 - using `challenger_id`  
