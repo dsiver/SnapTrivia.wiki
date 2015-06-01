@@ -18,7 +18,7 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 4. Start rails server with `rails s`  
 
 ### Admin Acct  
-Log In Account: snaptriviagame@gmail.com  
+Log In Account: snaptriviagame[at]gmail.com  
 Password: administratorpassword  
 
 #### Resources
