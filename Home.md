@@ -18,15 +18,15 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 4. Start rails server with `rails s`  
 
 ### Admin Acct  
-Log In Account: snaptriviagame[at]gmail.com  
+Log In Account: snaptriviagame[at]gmail.com (**NOTE:** *substitute [at] with @ symbol*)  
 Password: administratorpassword  
 
 #### Resources
-Website used with great instructions for making installation of Postgres hassle free:
-  https://www.codefellows.org/blog/three-battle-tested-ways-to-install-postgresql
+Website used with great instructions for making installation of Postgres hassle free:  
+https://www.codefellows.org/blog/three-battle-tested-ways-to-install-postgresql  
 
 Codeship: https://codeship.com/  
 Heroku: http://www.heroku.com/  
 Heroku Toolbelt: https://toolbelt.heroku.com/  
 Bootstrap snippets: http://bootsnip.com/  
-[Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)
+[Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)  
