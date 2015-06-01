@@ -23,6 +23,11 @@
 #### Achievements (Trophy System)  
 [Merit](https://github.com/merit-gem/merit)
 
+#### Front End Web Development (Game)  
+[bootstrap-sass](https://github.com/twbs/bootstrap-sass)
+[better_errors](https://github.com/charliesome/better_errors)
+[font-awesome-rails](https://github.com/bokmann/font-awesome-rails)
+
 ## Deployment  
 Codeship: https://codeship.com/  
 Heroku: http://www.heroku.com/  
