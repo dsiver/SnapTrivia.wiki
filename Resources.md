@@ -27,6 +27,7 @@
 [bootstrap-sass](https://github.com/twbs/bootstrap-sass)     
 [better_errors](https://github.com/charliesome/better_errors)     
 [font-awesome-rails](https://github.com/bokmann/font-awesome-rails)    
+[binding_of_caller](https://github.com/banister/binding_of_caller)   
 
 ## Deployment  
 Codeship: https://codeship.com/  
