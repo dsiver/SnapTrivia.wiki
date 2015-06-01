@@ -3,7 +3,7 @@
 
 ### Known Bugs  
 #### Game Play  
-- When seeding the database, hyper-threading can affect randomly generated player statistical data. This is due to a game's players being modified concurrently. At times, a player's `answers_correct` attribute can be greater than their `total_correct` attribute. This can throw off spoofed statistical data. 
+- When seeding the database, hyper-threading can affect randomly generated player statistical data. This is due to a game's players being modified concurrently, despite locks placed on objects during processes in the `seed.rb` file. At times, a player's `answers_correct` attribute can be greater than their `total_correct` attribute. This can throw off spoofed statistical data. **This does NOT occur during normal game play while the application is running.**  
 - Refreshing page after starting a new game creates duplicates in the database. This is related to Rails 4 and Turbolinks.  
 - Back button and page caching allows players to go back and answer a question.  
 
