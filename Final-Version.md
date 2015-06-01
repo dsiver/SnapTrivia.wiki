@@ -24,6 +24,8 @@ Individual tests can be run with: `rake test TEST='path to test'`
 - For example: `rake test TEST=test/models/challenge_test.rb`  
 
 ## Notes  
+### Site Style  
+There are existing issues with CSS, site style, and page display. These issues merely affect the overall look of the site and presentation of pages.  
 ### Implementation  
 The application uses *Traditional* dynos on Heroku consisting of **one** web dyno to keep development costs low. The dyno will sleep after a period of inactivity and is **required to sleep a minimum of 6 hours per day**. If navigating to the site during sleep time, you may experience an abnormal load time as the dyno warms up. It is possible for the dyno to fail during this process and will need to be manually started from the online Heroku Dashboard.  
 
