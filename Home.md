@@ -18,8 +18,11 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 4. Start rails server with `rails s`  
 
 ### Administrator Account  
-Log In: snaptriviagame[at]gmail.com (**NOTE:** *substitute [at] with @ symbol*)  
-Password: administratorpassword  
+**Log In:**  
+ snaptriviagame[at]gmail.com (**NOTE:** *substitute [at] with @ symbol*)  
+
+**Password:**  
+ administratorpassword  
 
 #### Resources
 Website used with great instructions for making installation of Postgres hassle free:  
