@@ -24,12 +24,4 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 **Password:**  
  administratorpassword  
 
-#### Resources
-Website used with great instructions for making installation of Postgres hassle free:  
-https://www.codefellows.org/blog/three-battle-tested-ways-to-install-postgresql  
-
-Codeship: https://codeship.com/  
-Heroku: http://www.heroku.com/  
-Heroku Toolbelt: https://toolbelt.heroku.com/  
-Bootstrap snippets: http://bootsnip.com/  
-[Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)  
+[Resources](https://github.com/dsiver/SnapTrivia/wiki/Resources)  
