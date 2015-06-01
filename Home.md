@@ -7,7 +7,7 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 - Kristi Chastain
 - David Siver
 
-[SnapTrivia Website](https://snaptrivia.herokuapp.com/)  
+[SnapTrivia Website on Heroku](https://snaptrivia.herokuapp.com/)  
 [Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)  
 [Final Version Report](https://github.com/dsiver/SnapTrivia/wiki/Final-Version)  
 
@@ -17,7 +17,7 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 3. Set up database by typing `rake db:drop db:create db:migrate db:seed`     
 4. Start rails server with `rails s`  
 
-### Admin Acct  
+### Administrator Account  
 Log In Account: snaptriviagame[at]gmail.com (**NOTE:** *substitute [at] with @ symbol*)  
 Password: administratorpassword  
 
