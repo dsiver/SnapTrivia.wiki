@@ -15,8 +15,10 @@ can be used to signal a winner
 can be used to signal a winner  
 
 ## Creation  
+Created via default constructors.  
 
 ## Class Methods  
+#### `games_by_user(user_id)`
 
 ## Instance Methods  
 
@@ -24,33 +26,33 @@ can be used to signal a winner
 
 ## Instance Methods  
 
-### active?  
+### `active?`  
 - true if game_status is Game::ACTIVE    
 - false if game_status is Game::GAME_OVER  
 
-### finished?  
+### `finished?`  
 - false if game_status is Game::ACTIVE    
 - true if game_status is Game::GAME_OVER  
 
-### normal_round?  
+### `normal_round?`  
 - true if 3 correct and no challenge  
 - false if 3 correct and challenge attribute changed  
 
-### bonus?  
+### `bonus?`  
 - false after 1st and 2nd correct in normal round  
 - true after 3rd correct in normal round  
 - false after 4th correct question in normal round  
 
-### player1_trophies  
+### `player1_trophies`  
 - returns as expected according to game attributes  
 
-### player2_trophies  
+### `player2_trophies`  
 - returns as expected according to game attributes  
 
-### get_available_trophies(user_id)  
+### `get_available_trophies(user_id)`  
 - returns the trophies the player is missing according to user_id  
 
-### can_challenge?  
+### `can_challenge?`  
 The tests for trophies include:  
 - for none
 - each has the same
@@ -61,7 +63,7 @@ The tests for trophies include:
 - challenger has nothing to wager
 - challenger has nothing to win  
 
-### set_challenge  
+### `set_challenge`  
 - returns  
     - true if no ongoing challenge exists or existing challenges ended 
     - false if an ongoing challenge exists  
@@ -69,37 +71,37 @@ The tests for trophies include:
     - Challenge::CHALLENGE_YES when no ongoing challenge  
     - remains same if ongoing challenge  
 
-### get_wagerable_trophies & get_winnable_trophies  
+### `get_wagerable_trophies` & `get_winnable_trophies`  
 Tests for trophies include:  
 - none in common
 - one in common
 - some in common
 - all in common  
 
-### end_round(user_id)  
+### `end_round(user_id)`  
 - ends player's turn according to user_id  
 
-### end_game  
+### `end_game`  
 - sets game_status attribute to Game::GAME_OVER  
 
-### give_trophy(subject, user_id)  
+### `give_trophy(subject, user_id)`  
 - attribute answers_correct resets after method call  
 - gives both players the correct trophy    
 
-### take_trophy(subject, user_id)  
+### `take_trophy(subject, user_id)`  
 - takes trophy from appropriate player  
 
-### apply_to_normal_round(subject, user_id, result)  
+### `apply_to_normal_round(subject, user_id, result)`  
 - increments answers_correct for 1st three questions, resets to 0 after 4th  
 - bonus remains false from 1 - 2 correct, and changes back after 4th correct  
 - ends round after question answered incorrectly for either player  
 - gives trophy to appropriate player after 4th question correct  
 - ends game when player wins  
 
-### apply_challenge_results  
+### `apply_challenge_results`  
 - trophies stay in place if there is a tie  
 - awards/removes appropriate player trophies when there is a winner  
 
-### player_wins?(user_id)  
+### `player_wins?(user_id)`  
 - true if user_id matches player with most trophies  
 - false if does not match  
