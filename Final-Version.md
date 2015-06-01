@@ -12,4 +12,4 @@ Testing was performed using existing test infrastructure in Ruby on Rails. These
 - When a particular class method was created, test cases were designed to ensure the method functioned as prescribed.  
 - All model tests can be run from the console by typing 'rake test:models'  
 - Individual tests can be run by typing rake test TEST='path to test'  
-    - For example: 'rake test TEST=test/models/challenge_test.rb'
+  - For example: 'rake test TEST=test/models/challenge_test.rb'
