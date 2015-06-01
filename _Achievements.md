@@ -39,4 +39,4 @@ To access these constants, prefix the name with Merit::BadgeRules.
 
 For example: If you want to display the trophy icon for the particular Achievement on a page, type Merit::BadgeRules::EXPERT_ICON.  
 
-To display a user's achievements, iterate through their 'badges' via method call on the user instance. For example: `current_user.badges.each do |badge| badge.custom_fields[:icon] badge.description end`
+To display a user's achievements, iterate through their 'badges' via method call on the user instance. The call returns an array. For example: `current_user.badges.each do |badge| badge.custom_fields[:icon] badge.description end`
