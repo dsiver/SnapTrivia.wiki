@@ -19,3 +19,8 @@ To prepare the test database, type `rake db:test:prepare`
 All model tests can be run from the console by typing: `rake test:models` in the application's root folder.  
 Individual tests can be run with: `rake test TEST='path to test'`  
 - For example: `rake test TEST=test/models/challenge_test.rb`  
+
+#### Notes  
+The application uses 'Traditional' dynos on Heroku consisting of **one** web dyno to keep development costs low. The dyno will sleep after a period of inactivity and is required to sleep a minimum of 6 hours per day. If navigating to the site during sleep time, you will experience an abnormal load time as the dyno warms up. It is possible for the dyno to fail during this process and will need to be manually started from the online Heroku Dashboard.  
+
+The database consists of a 'non-production-tier' or 'hobby-tier' or 'Hobby Dev' Postgres database to keep costs to a minimum. Use of another tier would require additional costs.  
