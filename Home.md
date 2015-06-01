@@ -7,23 +7,19 @@ SnapTrivia is a Capstone project for CS 4982, University of West Georgia, Fall, 
 - Kristi Chastain
 - David Siver
 
-[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)  
-[Final Version](https://github.com/dsiver/SnapTrivia/wiki/Final-Version)  
 [SnapTrivia Website](https://snaptrivia.herokuapp.com/)  
+[Project Proposal](https://drive.google.com/a/westga.edu/file/d/0BwEswiTG0m4hNUxDWEM1WXpaVGs/view?usp=sharing)  
+[Final Version Report](https://github.com/dsiver/SnapTrivia/wiki/Final-Version)  
 
 ###Installation Notes:  
 1. Open terminal window and navigate to root folder of application  
-2. Run bundle install to install missing gems: bundle install 
-3. Set up database:  
-    1. Rake db:drop  
-    2. Rake db:create  
-    3. Rake db:seed   
-4. Start rails server: rails s  
+2. Type `bundle install` to install missing gems  
+3. Set up database by typing `rake db:drop db:create db:migrate db:seed`     
+4. Start rails server with `rails s`  
 
 ### Admin Acct  
-snaptriviagame@gmail.com,   administratorpassword  
-
-
+Log In Account: snaptriviagame@gmail.com  
+Password: administratorpassword  
 
 #### Resources
 Website used with great instructions for making installation of Postgres hassle free:
