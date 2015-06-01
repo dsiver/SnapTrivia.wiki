@@ -23,11 +23,7 @@ Heroku url: [SnapTrivia](https://snaptrivia.herokuapp.com/)
 4. Start rails server: rails s  
 
 ### Admin Acct  
-admin@admin.com,   12345678  
-
-### Additional User Accts   
-* tinkerbell@disney.org, password  
-* leonardo@tmnt.org, password  
+snaptriviagame@gmail.com,   administratorpassword  
 
 ### Bugs & Missing Features  
 #### Game  
