@@ -24,14 +24,14 @@
 [Merit](https://github.com/merit-gem/merit)
 
 #### Front End Web Development (Game)  
-[bootstrap-sass](https://github.com/twbs/bootstrap-sass)     
-[better_errors](https://github.com/charliesome/better_errors)     
-[font-awesome-rails](https://github.com/bokmann/font-awesome-rails)    
-[binding_of_caller](https://github.com/banister/binding_of_caller)   
+[Bootstrap SASS](https://github.com/twbs/bootstrap-sass)     
+[Better Errors](https://github.com/charliesome/better_errors)     
+[Font Awesome Rails](https://github.com/bokmann/font-awesome-rails)    
+[Binding of Caller](https://github.com/banister/binding_of_caller)   
 
 ## Deployment  
-Codeship: https://codeship.com/  
-Heroku: http://www.heroku.com/  
-Heroku Toolbelt: https://toolbelt.heroku.com/  
-Bootstrap snippets: http://bootsnip.com/  
+[Codeship](https://codeship.com/)  
+[Heroku](http://www.heroku.com/)  
+[Heroku Toolbelt](https://toolbelt.heroku.com/)  
+[Bootstrap Snippets](http://bootsnip.com/)  
 [Project Must Haves](https://drive.google.com/a/westga.edu/file/d/0BzCBNyJr8aaGWGpvZWRPRk41Ujg/view?usp=sharing)  
