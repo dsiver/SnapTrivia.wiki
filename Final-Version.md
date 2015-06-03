@@ -9,7 +9,7 @@ When seeding the database, hyper-threading can affect randomly generated player 
 ### Game Play  
 - Refreshing page after starting a new game creates duplicates in the database. This is related to Rails 4 and Turbolinks.  
 - Back button and page caching allows players to go back and answer a question.  
-  - This has been fixed via the following commit: [See Here](https://github.com/dsiver/SnapTrivia/commit/0afe0ccaf0b7c9e3bd642fa2212e8ca5f42f584e)  
+  - **This has been fixed via the following commit:** [See Here](https://github.com/dsiver/SnapTrivia/commit/0afe0ccaf0b7c9e3bd642fa2212e8ca5f42f584e)  
 
 ## Testing 
 ### Method Used  
