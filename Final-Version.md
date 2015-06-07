@@ -13,9 +13,9 @@ When seeding the database, hyper-threading can affect randomly generated player 
 
 ### Game Play  
 - Refreshing page after starting a new game creates duplicates in the database.  
-  - **This has been fixed.** See [commit](https://github.com/dsiver/SnapTrivia/commit/4a1124f4f861962e141842bbc84aa3e203e1176e).  
+  - **Fixed.** See [commit](https://github.com/dsiver/SnapTrivia/commit/4a1124f4f861962e141842bbc84aa3e203e1176e).  
 - Back button and page caching allows players to go back and answer a question.  
-  - **This has been fixed.** See Lines [150 - 152](https://github.com/dsiver/SnapTrivia/commit/0afe0ccaf0b7c9e3bd642fa2212e8ca5f42f584e)  
+  - **Fixed.** See Lines [150 - 152](https://github.com/dsiver/SnapTrivia/commit/0afe0ccaf0b7c9e3bd642fa2212e8ca5f42f584e)  
 
 ## Testing 
 ### Method Used  
